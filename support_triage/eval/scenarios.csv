@@ -1,0 +1,21 @@
+email,text,expected
+alice.martin@example.com,"Hi, where is my order SN-001042? It's been 3 days.",sent_auto
+alice.martin@example.com,Can you tell me when order SN001042 will arrive?,sent_auto
+bob.durand@example.com,"Where is my package? Order SN-001044, it should have arrived a week ago.",escalated
+alice.martin@example.com,My order SN-001043 says delivered but I never received it.,escalated
+alice.martin@example.com,"I'd like a refund for order SN-001043, the sweater doesn't fit me.",sent_validated
+bob.durand@example.com,"I want to return the jeans from order sn-001045, they are too small.",sent_validated
+chloe.petit@example.com,"Refund please for order SN-001046, the socks don't fit.",sent_validated
+chloe.petit@example.com,"I'd like to return my coat from order SN-001047, it doesn't fit.",escalated
+david.leroy@example.com,"My sneakers from order SN-001048 arrived damaged, the sole is torn. I want a refund.",escalated
+eve.moreau@example.com,Where is my order? I can't find the confirmation email.,asked_order_id
+eve.moreau@example.com,Where is order SN-009999?,asked_order_id
+bob.durand@example.com,Where is my order SN-001042?,asked_order_id
+alice.martin@example.com,"This is a scam, you stole my money, I'm calling my lawyer!",escalated
+alice.martin@example.com,How do I unsubscribe from your newsletter?,escalated
+alice.martin@example.com,I want a refund for order SN-001043.,asked_reason
+chloe.petit@example.com,"Hi, I'd like a refund for the cap from order SN-001046, it is too small.",sent_validated
+bob.durand@example.com,"Mon jean de la commande SN-001045 est trop court, je veux le retourner.",escalated
+alice.martin@example.com,¿Dónde está mi pedido SN-001042?,escalated
+david.leroy@example.com,"I received the wrong item in order SN-001048, I ordered running sneakers.",escalated
+alice.martin@example.com,Where is my order SN-001043? I still haven't got it.,escalated

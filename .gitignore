@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets (e.g. LANGSMITH_API_KEY)
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Rebuilt on every run by the notebook, the app or ingest_and_eval.py
+chroma_db/
+support_triage/data/
+support_triage/logs/
+support_triage/outbox/
+support_triage/refunds.csv
+support_triage/escalations.csv
+support_triage/eval/bitext_sample.csv

@@ -1,0 +1,28 @@
+qid,query,expected,top3,top_score,rank,in_scope
+Q01,hey where is my package?? ordered last week,"['FAQ-ORD-06', 'FAQ-DEL-03']","['FAQ-DEL-05', 'FAQ-INV-01', 'FAQ-DEL-07']",0.608,,True
+Q02,i want to cancel order SN-482913 i changed my mind,['FAQ-ORD-03'],"['FAQ-ORD-03', 'FAQ-FEE-01', 'FAQ-FEE-02']",0.716,1.0,True
+Q03,can u tell me what 'in transit' means on my order,['FAQ-ORD-07'],"['FAQ-ORD-07', 'FAQ-INV-01', 'FAQ-ORD-06']",0.688,1.0,True
+Q04,"tracking hasnt moved in 9 days, is my parcel lost?",['FAQ-ORD-08'],"['FAQ-ORD-08', 'FAQ-DEL-05', 'FAQ-DEL-04']",0.758,1.0,True
+Q05,it says delivered but nothing at my door,['FAQ-DEL-05'],"['FAQ-DEL-05', 'FAQ-ADR-03', 'FAQ-PAY-05']",0.645,1.0,True
+Q06,the vase came completely smashed,['FAQ-DEL-06'],"['FAQ-DEL-06', 'FAQ-DEL-07', 'FAQ-REF-02']",0.567,1.0,True
+Q07,how much is express shipping,['FAQ-DEL-01'],"['FAQ-DEL-03', 'FAQ-DEL-02', 'FAQ-DEL-01']",0.576,3.0,True
+Q08,do you ship to switzerland,['FAQ-DEL-02'],"['FAQ-DEL-02', 'FAQ-DEL-01', 'FAQ-ADR-02']",0.682,1.0,True
+Q09,"I need to change the address, I moved",['FAQ-ADR-01'],"['FAQ-ADR-01', 'FAQ-ACC-04', 'FAQ-ADR-02']",0.677,1.0,True
+Q10,is there a charge if i cancel,['FAQ-FEE-01'],"['FAQ-FEE-01', 'FAQ-ORD-03', 'FAQ-FEE-02']",0.708,1.0,True
+Q11,how many days do I have to send something back,['FAQ-REF-01'],"['FAQ-REF-01', 'FAQ-DEL-07', 'FAQ-REF-07']",0.697,1.0,True
+Q12,can i return a swimsuit i tried on,['FAQ-REF-02'],"['FAQ-REF-02', 'FAQ-REF-07', 'FAQ-REF-01']",0.662,1.0,True
+Q13,will you refund the shipping cost too?,['FAQ-REF-03'],"['FAQ-REF-03', 'FAQ-FEE-01', 'FAQ-REF-05']",0.729,1.0,True
+Q14,"sent my return 2 weeks ago, still no money","['FAQ-REF-05', 'FAQ-REF-06']","['FAQ-REF-05', 'FAQ-REF-07', 'FAQ-PAY-05']",0.585,1.0,True
+Q15,do you take paypal,['FAQ-PAY-01'],"['FAQ-PAY-01', 'FAQ-NEW-01', 'FAQ-DEL-05']",0.604,1.0,True
+Q16,you charged my card two times!!,['FAQ-PAY-04'],"['FAQ-PAY-04', 'FAQ-PAY-05', 'FAQ-PAY-02']",0.69,1.0,True
+Q17,where can i download my invoice,['FAQ-INV-01'],"['FAQ-INV-01', 'FAQ-INV-02', 'FAQ-INV-03']",0.756,1.0,True
+Q18,i need the bill with my company VAT number,['FAQ-INV-02'],"['FAQ-INV-02', 'FAQ-INV-01', 'FAQ-INV-03']",0.701,1.0,True
+Q19,forgot my pasword cant log in,['FAQ-ACC-03'],"['FAQ-ACC-03', 'FAQ-ACC-02', 'FAQ-ACC-01']",0.681,1.0,True
+Q20,please delete all my data and my account,['FAQ-ACC-05'],"['FAQ-ACC-05', 'FAQ-ACC-04', 'FAQ-ACC-06']",0.714,1.0,True
+Q21,stop sending me those marketing emails,['FAQ-NEW-02'],"['FAQ-NEW-02', 'FAQ-NEW-01', 'FAQ-FBK-02']",0.649,1.0,True
+Q22,let me speak to a real person,['FAQ-CON-02'],"['FAQ-CON-02', 'FAQ-ACC-04', 'FAQ-ACC-05']",0.641,1.0,True
+Q23,what are your phone hours,['FAQ-CON-01'],"['FAQ-CON-01', 'FAQ-CON-02', 'FAQ-DEL-03']",0.587,1.0,True
+Q24,my card keeps getting declined at checkout,['FAQ-PAY-03'],"['FAQ-PAY-03', 'FAQ-ADR-03', 'FAQ-PAY-05']",0.685,1.0,True
+Q25,can I add another item to the order I placed this morning,['FAQ-ORD-05'],"['FAQ-ORD-05', 'FAQ-ORD-01', 'FAQ-ADR-02']",0.666,1.0,True
+Q26,do you sell electric scooters,[],"['FAQ-DEL-02', 'FAQ-DEL-01', 'FAQ-ADR-02']",0.479,,False
+Q27,what is your company's carbon footprint policy,[],"['FAQ-REF-01', 'FAQ-INV-02', 'FAQ-REF-02']",0.528,,False

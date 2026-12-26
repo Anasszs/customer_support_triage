@@ -1,0 +1,19 @@
+# Agent
+langgraph~=1.3
+langchain-core~=1.9
+langchain-ollama~=1.2
+langchain-chroma~=1.2
+chromadb~=1.5
+pydantic~=2.14
+langsmith          # optional tracing, off by default
+
+# Synthetic data and evaluation
+faker
+datasets
+numpy
+pandas
+requests
+
+# Interfaces
+streamlit~=1.69
+jupyter

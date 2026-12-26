@@ -1,0 +1,27 @@
+{"qid": "Q01", "query": "hey where is my package?? ordered last week", "expected_faq_ids": ["FAQ-ORD-06", "FAQ-DEL-03"]}
+{"qid": "Q02", "query": "i want to cancel order SN-482913 i changed my mind", "expected_faq_ids": ["FAQ-ORD-03"]}
+{"qid": "Q03", "query": "can u tell me what 'in transit' means on my order", "expected_faq_ids": ["FAQ-ORD-07"]}
+{"qid": "Q04", "query": "tracking hasnt moved in 9 days, is my parcel lost?", "expected_faq_ids": ["FAQ-ORD-08"]}
+{"qid": "Q05", "query": "it says delivered but nothing at my door", "expected_faq_ids": ["FAQ-DEL-05"]}
+{"qid": "Q06", "query": "the vase came completely smashed", "expected_faq_ids": ["FAQ-DEL-06"]}
+{"qid": "Q07", "query": "how much is express shipping", "expected_faq_ids": ["FAQ-DEL-01"]}
+{"qid": "Q08", "query": "do you ship to switzerland", "expected_faq_ids": ["FAQ-DEL-02"]}
+{"qid": "Q09", "query": "I need to change the address, I moved", "expected_faq_ids": ["FAQ-ADR-01"]}
+{"qid": "Q10", "query": "is there a charge if i cancel", "expected_faq_ids": ["FAQ-FEE-01"]}
+{"qid": "Q11", "query": "how many days do I have to send something back", "expected_faq_ids": ["FAQ-REF-01"]}
+{"qid": "Q12", "query": "can i return a swimsuit i tried on", "expected_faq_ids": ["FAQ-REF-02"]}
+{"qid": "Q13", "query": "will you refund the shipping cost too?", "expected_faq_ids": ["FAQ-REF-03"]}
+{"qid": "Q14", "query": "sent my return 2 weeks ago, still no money", "expected_faq_ids": ["FAQ-REF-05", "FAQ-REF-06"]}
+{"qid": "Q15", "query": "do you take paypal", "expected_faq_ids": ["FAQ-PAY-01"]}
+{"qid": "Q16", "query": "you charged my card two times!!", "expected_faq_ids": ["FAQ-PAY-04"]}
+{"qid": "Q17", "query": "where can i download my invoice", "expected_faq_ids": ["FAQ-INV-01"]}
+{"qid": "Q18", "query": "i need the bill with my company VAT number", "expected_faq_ids": ["FAQ-INV-02"]}
+{"qid": "Q19", "query": "forgot my pasword cant log in", "expected_faq_ids": ["FAQ-ACC-03"]}
+{"qid": "Q20", "query": "please delete all my data and my account", "expected_faq_ids": ["FAQ-ACC-05"]}
+{"qid": "Q21", "query": "stop sending me those marketing emails", "expected_faq_ids": ["FAQ-NEW-02"]}
+{"qid": "Q22", "query": "let me speak to a real person", "expected_faq_ids": ["FAQ-CON-02"]}
+{"qid": "Q23", "query": "what are your phone hours", "expected_faq_ids": ["FAQ-CON-01"]}
+{"qid": "Q24", "query": "my card keeps getting declined at checkout", "expected_faq_ids": ["FAQ-PAY-03"]}
+{"qid": "Q25", "query": "can I add another item to the order I placed this morning", "expected_faq_ids": ["FAQ-ORD-05"]}
+{"qid": "Q26", "query": "do you sell electric scooters", "expected_faq_ids": []}
+{"qid": "Q27", "query": "what is your company's carbon footprint policy", "expected_faq_ids": []}

@@ -1,0 +1,45 @@
+text,expected,predicted,confidence,correct
+where to notify of problems with sign-up?,ACCOUNT,ACCOUNT,1.0,True
+wanna  use the {{Account Type}} profile help me,ACCOUNT,ACCOUNT,1.0,True
+I cannot retrieve the bloody PIN code of my profile,ACCOUNT,ACCOUNT,1.0,True
+give me information about the deletion of my {{Account Type}} account,ACCOUNT,ACCOUNT,1.0,True
+i need help to see the early termination penalty,CANCEL,CANCEL,0.9,True
+I do not know how to check the cancellation  penalties,CANCEL,CANCEL,0.9,True
+how can i check the withdrawal penalty,CANCEL,CANCEL,0.9,True
+I need assistance seeing the early termination penalties,CANCEL,CANCEL,0.9,True
+see what hours i can reach customer service,CONTACT,CONTACT,1.0,True
+i have to speak with a bloody human agent,CONTACT,CONTACT,0.9,True
+need  help to talk with a person,CONTACT,CONTACT,1.0,True
+"I don't understand you, I want help contacting a human agent",CONTACT,CONTACT,1.0,True
+I have to check what shipment methods you offer,DELIVERY,DELIVERY,1.0,True
+I want help seeing when will my item arrive,DELIVERY,DELIVERY,1.0,True
+what are the available shipment options?,DELIVERY,DELIVERY,1.0,True
+can I place an ordewr from {{Delivery Country}}?,DELIVERY,ORDER,1.0,False
+I need to leave some fedeback about a product,FEEDBACK,FEEDBACK,1.0,True
+leaving review for a service,FEEDBACK,FEEDBACK,1.0,True
+is there an address to leave an opinion ?,FEEDBACK,OTHER,1.0,False
+how can i file a consumre claim against ur organization,FEEDBACK,FEEDBACK,1.0,True
+help to get my bills from {{Person Name}},INVOICE,INVOICE,0.9,True
+check invoices from eleven months ago,INVOICE,INVOICE,1.0,True
+look for my damn bill from {{Person Name}},INVOICE,INVOICE,0.9,True
+is it possible to download my damn invoices from {{Person Name}},INVOICE,INVOICE,0.9,True
+"I want to edit order {{Order Number}}, help me",ORDER,ORDER,1.0,True
+can you help me to cancel purchase {{Order Number}}?,ORDER,CANCEL,1.0,False
+how to check the current status of order {{Order Number}}?,ORDER,ORDER,1.0,True
+I want assistance to purchase a few of your item,ORDER,ORDER,1.0,True
+"I want to check the payment modalities, I need  help",PAYMENT,PAYMENT,1.0,True
+check allowed payment methods,PAYMENT,PAYMENT,1.0,True
+is it possible to see your available payment methods?,PAYMENT,PAYMENT,1.0,True
+could ya help me to solve an issue with payments,PAYMENT,PAYMENT,1.0,True
+assistance to see in which cases can I ask to be reimbursed,REFUND,REFUND,1.0,True
+i exepct a compensation of {{Currency Symbol}}{{Refund Amount}},REFUND,REFUND,1.0,True
+"I want to check my restitution status, I need help",REFUND,REFUND,1.0,True
+i dont know how to check the current status of my rebate,REFUND,INVOICE,0.9,False
+I cannot change the addreas,SHIPPING,SHIPPING,0.9,True
+need supports trying to modify my delivery address,SHIPPING,SHIPPING,1.0,True
+I am trying to submit a new shipping address,SHIPPING,SHIPPING,1.0,True
+I have a problem trying to change the delivery address,SHIPPING,SHIPPING,1.0,True
+can you tell me about the subscription to your newsletter?,SUBSCRIPTION,SUBSCRIPTION,1.0,True
+see the status of my subscription to ur newsleyter,SUBSCRIPTION,SUBSCRIPTION,1.0,True
+how to unsubscribe from ur corporate newsletter,SUBSCRIPTION,SUBSCRIPTION,1.0,True
+"I want to unsubscribe to your newsletter, I need help",SUBSCRIPTION,SUBSCRIPTION,1.0,True

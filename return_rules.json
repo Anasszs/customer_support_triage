@@ -1,0 +1,45 @@
+{
+  "currency": "EUR",
+  "return_window_days": 30,
+  "full_shipping_refund_window_days": 14,
+  "change_of_mind_return_label_fee": 4.9,
+  "damage_or_wrong_item_report_window_days": 7,
+  "lost_parcel_no_update_business_days": {
+    "domestic": 7,
+    "international": 10
+  },
+  "refund_processing_business_days": 5,
+  "non_returnable_categories": [
+    "personalised",
+    "hygiene_opened",
+    "underwear_swimwear_unsealed",
+    "gift_card",
+    "digital"
+  ],
+  "free_return_reasons": [
+    "defective",
+    "damaged",
+    "wrong_item"
+  ],
+  "escalation": {
+    "lost_parcel": true,
+    "damaged_item": true,
+    "refund_amount_above": 50.0,
+    "complaint": true,
+    "contact_human_agent": true
+  },
+  "human_approval_required_for": [
+    "any_refund",
+    "any_refusal",
+    "verification_failed"
+  ],
+  "source_faq_ids": [
+    "FAQ-REF-01",
+    "FAQ-REF-02",
+    "FAQ-REF-03",
+    "FAQ-REF-04",
+    "FAQ-DEL-05",
+    "FAQ-DEL-06",
+    "FAQ-ORD-08"
+  ]
+}

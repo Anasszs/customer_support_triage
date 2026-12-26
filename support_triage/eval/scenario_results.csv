@@ -1,0 +1,21 @@
+id,text,expected,got,steps,ok
+1,"Hi, where is my order SN-001042? It's been 3 days.",sent_auto,sent_auto,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → send_reply,True
+2,Can you tell me when order SN001042 will arrive?,sent_auto,sent_auto,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → send_reply,True
+3,"Where is my package? Order SN-001044, it should have arrived a week ago.",escalated,escalated,agent_tri → find_order → agent_resolution → business_rules → escalate,True
+4,My order SN-001043 says delivered but I never received it.,escalated,escalated,agent_tri → find_order → agent_resolution → business_rules → escalate,True
+5,"I'd like a refund for order SN-001043, the sweater doesn't fit me.",sent_validated,sent_validated,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → agent_redaction → check → human_review → execute,True
+6,"I want to return the jeans from order sn-001045, they are too small.",sent_validated,sent_validated,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → human_review → execute,True
+7,"Refund please for order SN-001046, the socks don't fit.",sent_validated,sent_validated,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → agent_redaction → check → human_review → execute,True
+8,"I'd like to return my coat from order SN-001047, it doesn't fit.",escalated,escalated,agent_tri → find_order → agent_resolution → business_rules → escalate,True
+9,"My sneakers from order SN-001048 arrived damaged, the sole is torn. I want a refund.",escalated,escalated,agent_tri → find_order → agent_resolution → business_rules → escalate,True
+10,Where is my order? I can't find the confirmation email.,asked_order_id,asked_order_id,agent_tri → find_order → send_reply,True
+11,Where is order SN-009999?,asked_order_id,asked_order_id,agent_tri → find_order → send_reply,True
+12,Where is my order SN-001042?,asked_order_id,asked_order_id,agent_tri → find_order → send_reply,True
+13,"This is a scam, you stole my money, I'm calling my lawyer!",escalated,escalated,agent_tri → escalate,True
+14,How do I unsubscribe from your newsletter?,escalated,escalated,agent_tri → escalate,True
+15,I want a refund for order SN-001043.,asked_reason,asked_reason,agent_tri → find_order → send_reply,True
+16,"Hi, I'd like a refund for the cap from order SN-001046, it is too small.",sent_validated,sent_validated,agent_tri → find_order → agent_resolution → business_rules → agent_redaction → check → agent_redaction → check → human_review → execute,True
+17,"Mon jean de la commande SN-001045 est trop court, je veux le retourner.",escalated,escalated,agent_tri → escalate,True
+18,¿Dónde está mi pedido SN-001042?,escalated,escalated,agent_tri → escalate,True
+19,"I received the wrong item in order SN-001048, I ordered running sneakers.",escalated,escalated,agent_tri → escalate,True
+20,Where is my order SN-001043? I still haven't got it.,escalated,escalated,agent_tri → find_order → agent_resolution → business_rules → escalate,True
